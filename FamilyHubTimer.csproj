@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Tizen.NET.Sdk/1.1.9">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>tizen10.0</TargetFramework>
+    <AssemblyName>FamilyHubTimer</AssemblyName>
+    <RootNamespace>FamilyHubTimer</RootNamespace>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    
+    <!-- App Version -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0</AssemblyVersion>
+    
+    <!-- TPK Packaging Configuration -->
+    <TizenCreateTpkOnBuild>true</TizenCreateTpkOnBuild>
+    <TizenPackageId>org.example.familyhubtimer</TizenPackageId>
+    
+    <!-- Signing - Use default profile or specify your own -->
+    <!-- For development, comment out the line below and add your profile name -->
+    <!-- <TizenSecurityProfile>FamilyHubTimerProfile</TizenSecurityProfile> -->
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)'=='Debug'">
+    <DebugType>embedded</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Tizen.NET" Version="10.0.0.17563" />
+    <PackageReference Include="Tizen.NET.Sdk" Version="1.1.9" />
+  </ItemGroup>
+
+  <!-- Include application resources -->
+  <ItemGroup>
+    <None Update="shared/res/FamilyHubTimer.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Manifest file -->
+  <ItemGroup>
+    <None Update="tizen-manifest.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

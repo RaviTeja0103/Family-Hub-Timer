@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "J7WFs4dPsrg=",
+  "success": true,
+  "projectFilePath": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj",
+  "expectedPackageFiles": [
+    "/Users/ritadas/.nuget/packages/microsoft.netcore.platforms/3.1.0/microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "/Users/ritadas/.nuget/packages/tizen.net/11.0.0.18033/tizen.net.11.0.0.18033.nupkg.sha512",
+    "/Users/ritadas/.nuget/packages/tizen.net.api10/10.0.0.17508/tizen.net.api10.10.0.0.17508.nupkg.sha512",
+    "/Users/ritadas/.nuget/packages/tizen.net.sdk/1.1.9/tizen.net.sdk.1.1.9.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "FamilyHubTimer depends on Tizen.NET (>= 10.0.0.17563) but Tizen.NET 10.0.0.17563 was not found. Tizen.NET 11.0.0.18033 was resolved instead.",
+      "projectPath": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj",
+      "libraryId": "Tizen.NET",
+      "targetGraphs": [
+        "Tizen,Version=v10.0"
+      ]
+    }
+  ]
+}

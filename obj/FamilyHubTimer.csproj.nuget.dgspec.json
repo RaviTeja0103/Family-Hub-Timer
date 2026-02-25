@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj": {}
+  },
+  "projects": {
+    "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj",
+        "projectName": "FamilyHubTimer",
+        "projectPath": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/FamilyHubTimer.csproj",
+        "packagesPath": "/Users/ritadas/.nuget/packages/",
+        "outputPath": "/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ritadas/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "tizen10.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "tizen10.0": {
+            "targetAlias": "tizen10.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "tizen10.0": {
+          "targetAlias": "tizen10.0",
+          "dependencies": {
+            "Tizen.NET": {
+              "target": "Package",
+              "version": "[10.0.0.17563, )"
+            },
+            "Tizen.NET.Sdk": {
+              "target": "Package",
+              "version": "[1.1.9, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

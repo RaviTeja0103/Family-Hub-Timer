@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)tizen.net.sdk/1.1.9/build/Tizen.NET.Sdk.targets" Condition="Exists('$(NuGetPackageRoot)tizen.net.sdk/1.1.9/build/Tizen.NET.Sdk.targets')" />
+    <Import Project="$(NuGetPackageRoot)tizen.net.api10/10.0.0.17508/build/tizen10.0/Tizen.NET.API10.targets" Condition="Exists('$(NuGetPackageRoot)tizen.net.api10/10.0.0.17508/build/tizen10.0/Tizen.NET.API10.targets')" />
+    <Import Project="$(NuGetPackageRoot)tizen.net/11.0.0.18033/build/tizen40/Tizen.NET.targets" Condition="Exists('$(NuGetPackageRoot)tizen.net/11.0.0.18033/build/tizen40/Tizen.NET.targets')" />
+  </ImportGroup>
+</Project>

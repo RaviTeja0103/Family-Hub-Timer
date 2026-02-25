@@ -1,0 +1,24 @@
+{
+  "runtimeTarget": {
+    "name": "Tizen,Version=v10.0/",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    "Tizen,Version=v10.0": {},
+    "Tizen,Version=v10.0/": {
+      "FamilyHubTimer/1.0.0": {
+        "runtime": {
+          "FamilyHubTimer.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FamilyHubTimer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

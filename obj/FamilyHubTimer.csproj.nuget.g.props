@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <RestoreSuccess Condition=" '$(RestoreSuccess)' == '' ">True</RestoreSuccess>
+    <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>
+    <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>
+    <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">/Users/ritadas/.nuget/packages/</NuGetPackageRoot>
+    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">/Users/ritadas/.nuget/packages/</NuGetPackageFolders>
+    <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
+    <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>
+  </PropertyGroup>
+  <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <SourceRoot Include="/Users/ritadas/.nuget/packages/" />
+  </ItemGroup>
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)tizen.net.sdk/1.1.9/build/Tizen.NET.Sdk.props" Condition="Exists('$(NuGetPackageRoot)tizen.net.sdk/1.1.9/build/Tizen.NET.Sdk.props')" />
+    <Import Project="$(NuGetPackageRoot)tizen.net.api10/10.0.0.17508/build/tizen10.0/Tizen.NET.API10.props" Condition="Exists('$(NuGetPackageRoot)tizen.net.api10/10.0.0.17508/build/tizen10.0/Tizen.NET.API10.props')" />
+    <Import Project="$(NuGetPackageRoot)tizen.net/11.0.0.18033/build/tizen40/Tizen.NET.props" Condition="Exists('$(NuGetPackageRoot)tizen.net/11.0.0.18033/build/tizen40/Tizen.NET.props')" />
+  </ImportGroup>
+  <PropertyGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <PkgTizen_NET_Sdk Condition=" '$(PkgTizen_NET_Sdk)' == '' ">/Users/ritadas/.nuget/packages/tizen.net.sdk/1.1.9</PkgTizen_NET_Sdk>
+  </PropertyGroup>
+</Project>

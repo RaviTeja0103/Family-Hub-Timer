@@ -1,0 +1,7 @@
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/bin/shared/res/FamilyHubTimer.png
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/bin/tizen-manifest.xml
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/bin/FamilyHubTimer.dll
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/FamilyHubTimer.deps.json
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/shared/res/FamilyHubTimer.png
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tpkroot/tizen-manifest.xml
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/org.example.familyhubtimer-1.0.0.tpk

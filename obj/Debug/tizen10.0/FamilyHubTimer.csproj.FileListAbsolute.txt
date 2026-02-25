@@ -1,0 +1,11 @@
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.csproj.AssemblyReference.cache
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.AssemblyInfoInputs.cache
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.AssemblyInfo.cs
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.csproj.CoreCompileInputs.cache
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/shared/res/FamilyHubTimer.png
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/tizen-manifest.xml
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/FamilyHubTimer.deps.json
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/bin/Debug/tizen10.0/FamilyHubTimer.dll
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/XamlC.stamp
+/Users/ritadas/Downloads/Ravi/UI_reference/FamilyHubTimer/obj/Debug/tizen10.0/FamilyHubTimer.dll

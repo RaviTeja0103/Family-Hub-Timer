@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns="http://tizen.org/ns/packages"
+          api-version="10"
+          package="org.example.familyhubtimer"
+          version="1.0.0">
+  <author email="developer@example.com">Developer</author>
+  <description>Family Hub Timer Application for Samsung Family Hub</description>
+  
+  <!-- TV Profile -->
+  <profile name="tv" />
+  
+  <!-- UI Application Definition -->
+  <ui-application appid="org.example.familyhubtimer"
+                  exec="FamilyHubTimer.dll"
+                  type="dotnet"
+                  multiple="false"
+                  taskmanage="true"
+                  launch_mode="single">
+    <label>Family Hub Timer</label>
+    <icon>FamilyHubTimer.png</icon>
+    
+    <!-- Samsung TV Metadata -->
+    <metadata key="http://samsung.com/tv/metadata/multiwindow.support" value="false"/>
+    <metadata key="http://tizen.org/metadata/allow-self-signed-certificate" value="true"/>
+  </ui-application>
+
+  <!-- Required Permissions -->
+  <privileges>
+    <!-- Alarm privileges for timer notifications -->
+    <privilege>http://tizen.org/privilege/alarm.set</privilege>
+    <privilege>http://tizen.org/privilege/alarm.get</privilege>
+    <privilege>http://tizen.org/privilege/notification</privilege>
+  </privileges>
+
+  <!-- Dependencies -->
+  <dependencies>
+    <dependency>Samsung.Tizen.TV.UIControls</dependency>
+  </dependencies>
+</manifest>
